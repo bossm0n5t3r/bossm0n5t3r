@@ -34,11 +34,11 @@ val bossm0n5t3r: Developer =
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [macOS에서 sudo에 Touch ID 설정하기 — Rust CLI로 켜고 끄는 방법](https://blog.m0n5t3r.com/posts/macos-sudo-touch-id/)
+- [OAuth 2.0 Token Exchange&lpar;RFC 8693&rpar;: 토큰 교환과 권한 위임](https://blog.m0n5t3r.com/posts/oauth2-token-exchange/)
 - [Agentic AI의 인증과 인가: OAuth 2.0에서 Human-in-the-Loop까지](https://blog.m0n5t3r.com/posts/agentic-ai-authentication-and-authorization/)
 - [Rust &lt;-&gt; Kotlin 타입 매핑 정리](https://blog.m0n5t3r.com/posts/rust-kotlin-type-mapping/)
 - [Kent Beck의 &#39;Software Engineering in the Age of AI&#39;를 보고](https://blog.m0n5t3r.com/posts/kent-beck-software-engineering-in-the-age-of-ai/)
-- [&quot;그로스 해킹: 데이터로 증명하는 성장의 공식&quot;을 읽고](https://blog.m0n5t3r.com/books/growth-hacking/)
-- [KotlinLLM Playground 만들기: asLlm&lpar;&rpar;과 mockLlm&lpar;&rpar; 실험해보기](https://blog.m0n5t3r.com/posts/kotlinllm-playground/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
