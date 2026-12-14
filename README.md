@@ -34,11 +34,11 @@ val bossm0n5t3r: Developer =
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [SHA-256이란? 해시 함수의 원리와 Git의 객체 ID](https://blog.m0n5t3r.com/posts/what-is-sha256/)
 - [macOS에서 sudo에 Touch ID 설정하기 — Rust CLI로 켜고 끄는 방법](https://blog.m0n5t3r.com/posts/macos-sudo-touch-id/)
 - [OAuth 2.0 Token Exchange&lpar;RFC 8693&rpar;: 토큰 교환과 권한 위임](https://blog.m0n5t3r.com/posts/oauth2-token-exchange/)
 - [Agentic AI의 인증과 인가: OAuth 2.0에서 Human-in-the-Loop까지](https://blog.m0n5t3r.com/posts/agentic-ai-authentication-and-authorization/)
 - [Rust &lt;-&gt; Kotlin 타입 매핑 정리](https://blog.m0n5t3r.com/posts/rust-kotlin-type-mapping/)
-- [Kent Beck의 &#39;Software Engineering in the Age of AI&#39;를 보고](https://blog.m0n5t3r.com/posts/kent-beck-software-engineering-in-the-age-of-ai/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
