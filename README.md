@@ -34,11 +34,11 @@ val bossm0n5t3r: Developer =
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [나는 AI를 어떻게 쓰고 있는가 &lpar;2026년 12월&rpar;](https://blog.m0n5t3r.com/posts/how-i-use-ai-2026-12/)
 - [SHA-256이란? 해시 함수의 원리와 Git의 객체 ID](https://blog.m0n5t3r.com/posts/what-is-sha256/)
 - [macOS에서 sudo에 Touch ID 설정하기 — Rust CLI로 켜고 끄는 방법](https://blog.m0n5t3r.com/posts/macos-sudo-touch-id/)
 - [OAuth 2.0 Token Exchange&lpar;RFC 8693&rpar;: 토큰 교환과 권한 위임](https://blog.m0n5t3r.com/posts/oauth2-token-exchange/)
 - [Agentic AI의 인증과 인가: OAuth 2.0에서 Human-in-the-Loop까지](https://blog.m0n5t3r.com/posts/agentic-ai-authentication-and-authorization/)
-- [Rust &lt;-&gt; Kotlin 타입 매핑 정리](https://blog.m0n5t3r.com/posts/rust-kotlin-type-mapping/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
