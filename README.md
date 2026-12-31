@@ -34,11 +34,11 @@ val bossm0n5t3r: Developer =
 ### Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026년 회고록 - 나는 생각한다, 고로 존재한다](https://blog.m0n5t3r.com/posts/2026-retrospective/)
 - [수습기간, 나도 회사를 평가하기로 했다](https://blog.m0n5t3r.com/posts/probation-review-framework/)
 - [liquid-kt 소개 — Kotlin과 Java에서 Liquid 템플릿 렌더링하기](https://blog.m0n5t3r.com/projects/liquid-kt/)
 - [나는 AI를 어떻게 쓰고 있는가 &lpar;2026년 12월&rpar;](https://blog.m0n5t3r.com/posts/how-i-use-ai-2026-12/)
 - [SHA-256이란? 해시 함수의 원리와 Git의 객체 ID](https://blog.m0n5t3r.com/posts/what-is-sha256/)
-- [macOS에서 sudo에 Touch ID 설정하기 — Rust CLI로 켜고 끄는 방법](https://blog.m0n5t3r.com/posts/macos-sudo-touch-id/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
